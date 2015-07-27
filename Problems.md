@@ -86,13 +86,18 @@ To solve the dependency, just override `jcl-over-slf4j` version for the failing 
 ```xml
 <plugin>
     <artifactId>maven-checkstyle-plugin</artifactId>
-        <version>2.15</version>
-        <dependencies>
-            <dependency>
-                <groupId>org.slf4j</groupId>
-                <artifactId>jcl-over-slf4j</artifactId>
-                <version>1.7.5</version>
-            </dependency>
-        </dependencies>
+    <version>2.15</version>
+    <dependencies>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>jcl-over-slf4j</artifactId>
+            <version>1.7.5</version>
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-jdk14</artifactId>
+            <version>1.7.5</version>
+        </dependency>
+    </dependencies>
 </plugin>
 ```
