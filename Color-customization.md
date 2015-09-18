@@ -1,4 +1,4 @@
-If you're not fine with default color settings, you can roll your own in `~/.m2/maven-color` with Groovy.
+If you're not fine with default color settings, you can roll your own in `~/.m2/maven.color` with Groovy.
 You must extends `com.github.jcgay.maven.color.core.CustomColorization` and overwrite the part you're interested in.
 
 ```groovy
