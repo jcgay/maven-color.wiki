@@ -30,6 +30,6 @@ If you don't wan't to modify a style just return an unconfigured `ansi()` instan
 Ansi onSuccess() {
     ansi()
 }
-```
+```
 
 You can refer to default maven-color implementation in `com.github.jcgay.maven.color.core.DefaultColorConfiguration `.
