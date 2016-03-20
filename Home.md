@@ -2,8 +2,7 @@ Welcome to the maven-color wiki!
 
 # Installation
 
-[Installation Maven >= 3.1.x](https://github.com/jcgay/maven-color#maven--31x)  
-[Installation Maven 3.0.x](https://github.com/jcgay/maven-color/tree/ba7da52b4b3d8ca764cac5faaa1aaced89297acc#maven-30x) with `maven-color 1.1` (latest version compatible with Maven 3.0.x)
+Full instructions [here](https://github.com/jcgay/maven-color/wiki/Installation)
 
 # Customization
 
