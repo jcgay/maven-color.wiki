@@ -25,12 +25,6 @@ If you are using Windows with Cygwin and you have `M2_HOME` environment variable
 
 Just replace all further occurences in example commands of `$M2_HOME` by `$(cygpath $M2_HOME)`.
 
-Maven relies on [SLF4J](http://www.slf4j.org/) internally, meaning you can choose what logger implementation you want to use. By default it comes with `slf4j-simple`.
-
-Read [United colors of Maven](http://aheritier.net/united-colors-of-maven/) to learn more about it !
-
-You can have colored console using `Logback` or `Log4j 2`.
-
 ## Logback
 
 Get maven-color-logback-bundle: [tar.gz](http://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-logback/1.3/maven-color-logback-1.3-bundle.tar.gz) or [zip](http://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-logback/1.3/maven-color-logback-1.3-bundle.zip).  
