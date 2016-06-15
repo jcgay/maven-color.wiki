@@ -29,7 +29,7 @@ You can choose between several [SLF4J](http://www.slf4j.org/) implementations to
 
 ## [Gossip](https://github.com/jdillon/gossip) (beta)
 
-This is the single implementation that should stay in `maven-color 2.0`. Currently in beta waiting for `Maven 3.5.0` release.
+This is the single implementation that should stay in `maven-color 2.0`. Currently in beta.
 
 Get maven-color-gossip-bundle: [tar.gz](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.0.0-beta/maven-color-gossip-2.0.0-beta-bundle.tar.gz) or [zip](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.0.0-beta/maven-color-gossip-2.0.0-beta-bundle.zip).  
 
@@ -68,7 +68,7 @@ Delete `$M2_HOME/lib/slf4j-simple-1.7.x.jar`.
 # Update from previous installation
 
 Cleanup your previous installation before following the guides.  
-In `$M2_HOME/lib/ext`, delete `maven-color*`, `logback*`, `log4j*`, `gossip*`, `jansi*`, `slf4j*`, `groovy*` and `cal10n*` files. (May vary between `Logback`, `Log4j 2` and `Gossip` installation)
+In `$M2_HOME/lib/ext`, delete `maven-color*`, `logback*`, `log4j*`, `gossip*`, `jansi*`, `slf4j*`, `groovy*` and `cal10n*` files (May vary between `Logback`, `Log4j 2` and `Gossip` installation).
 
 # Ansible
 
