@@ -54,6 +54,10 @@ Delete `$M2_HOME/lib/slf4j-simple-1.7.x.jar`.
 Cleanup your previous installation before following the guides.  
 In `$M2_HOME/lib/ext`, delete `maven-color*`, `logback*`, `log4j*`, `jansi*`, `slf4j*`, `groovy*` and `cal10n*` files. (May vary between `Logback` or `Log4j 2` installation)
 
+# Ansible
+
+If you are provisionning your installation with Ansible you can find [freemanjp](https://github.com/freemanjp)'s role on [Ansible Galaxy](https://galaxy.ansible.com/gantsign/maven-color/).
+
 # Maven 3.0.x
 
 Use [maven-color 1.1](https://github.com/jcgay/maven-color/tree/v1.1#maven-30x) which is the last release compatible with Maven 3.0.x.
