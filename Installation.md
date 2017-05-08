@@ -25,45 +25,18 @@ If you are using Windows with Cygwin and you have `M2_HOME` environment variable
 
 Just replace all further occurences in example commands of `$M2_HOME` by `$(cygpath $M2_HOME)`.
 
-You can choose between several [SLF4J](http://www.slf4j.org/) implementations to colorize your Maven console. Just pick one from below:
+## [Gossip](https://github.com/jdillon/gossip)
 
-## [Gossip](https://github.com/jdillon/gossip) (beta)
-
-This is the single implementation that should stay in `maven-color 2.0`. Currently in beta.
-
-Get maven-color-gossip-bundle: [tar.gz](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.0.0-beta/maven-color-gossip-2.0.0-beta-bundle.tar.gz) or [zip](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.0.0-beta/maven-color-gossip-2.0.0-beta-bundle.zip).  
+Get maven-color-gossip-bundle: [tar.gz](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.0.0/maven-color-gossip-2.0.0-bundle.tar.gz) or [zip](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.0.0/maven-color-gossip-2.0.0-bundle.zip).  
 
 Extract it in your `$M2_HOME` folder. It contains gossip dependencies.  
 
-    tar xvfz maven-color-gossip-2.0.0-beta-bundle.tar.gz -C $M2_HOME
+    tar xvfz maven-color-gossip-2.0.0-bundle.tar.gz -C $M2_HOME
 
-Delete `$M2_HOME/lib/slf4j-simple-1.7.x.jar`.
-
-    rm $M2_HOME/lib/slf4j-simple-1.7.*.jar
-
-## Logback
-
-Get maven-color-logback-bundle: [tar.gz](http://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-logback/1.6.0/maven-color-logback-1.6.0-bundle.tar.gz) or [zip](http://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-logback/1.6.0/maven-color-logback-1.6.0-bundle.zip).  
-
-Extract it in your `$M2_HOME` folder. It contains logback dependencies and logging configuration.  
-
-    tar xvfz maven-color-logback-1.6.0-bundle.tar.gz -C $M2_HOME
-
-Delete `$M2_HOME/lib/slf4j-simple-1.7.x.jar`.
+Delete `$M2_HOME/lib/slf4j-simple-1.7.x.jar` or `maven-slf4j-provider-x.x.x` (depends on your Maven version).
 
     rm $M2_HOME/lib/slf4j-simple-1.7.*.jar
-
-## Log4j 2
-
-Get maven-color-log4j2-bundle: [tar.gz](http://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-log4j2/1.6.0/maven-color-log4j2-1.6.0-bundle.tar.gz) or [zip](http://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-log4j2/1.6.0/maven-color-log4j2-1.6.0-bundle.zip).  
-
-Extract it in your `$M2_HOME` folder. It contains Log4j 2 dependencies and logging configuration.  
-
-    tar xvfz maven-color-log4j2-1.6.0-bundle.tar.gz -C $M2_HOME
-
-Delete `$M2_HOME/lib/slf4j-simple-1.7.x.jar`.
-
-    rm $M2_HOME/lib/slf4j-simple-1.7.*.jar
+    rm $M2_HOME/lib/maven-slf4j-provider*.jar
 
 # Update from previous installation
 
