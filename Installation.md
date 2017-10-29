@@ -27,11 +27,11 @@ Just replace all further occurences in example commands of `$M2_HOME` by `$(cygp
 
 ## [Gossip](https://github.com/jdillon/gossip)
 
-Get maven-color-gossip-bundle: [tar.gz](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.0.0/maven-color-gossip-2.0.0-bundle.tar.gz) or [zip](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.0.0/maven-color-gossip-2.0.0-bundle.zip).  
+Get maven-color-gossip-bundle: [tar.gz](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.1.0/maven-color-gossip-2.1.0-bundle.tar.gz) or [zip](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.1.0/maven-color-gossip-2.1.0-bundle.zip).  
 
 Extract it in your `$M2_HOME` folder. It contains gossip dependencies.  
 
-    tar xvfz maven-color-gossip-2.0.0-bundle.tar.gz -C $M2_HOME
+    tar xvfz maven-color-gossip-2.1.0-bundle.tar.gz -C $M2_HOME
 
 Delete `$M2_HOME/lib/slf4j-simple-1.7.x.jar` or `maven-slf4j-provider-x.x.x` (depends on your Maven version).
 
