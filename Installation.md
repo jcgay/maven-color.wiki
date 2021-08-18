@@ -27,12 +27,12 @@ Just replace all further occurences in example commands of `$M2_HOME` by `$(cygp
 
 ## [Gossip](https://github.com/jdillon/gossip)
 
-Maven >= `3.5.x`: Get maven-color-gossip-bundle (without Jansi): [tar.gz](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.1.1/maven-color-gossip-2.1.1-bundle-without-jansi.tar.gz) or [zip](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.1.1/maven-color-gossip-2.1.1-bundle-without-jansi.zip).  
-Maven < `3.5.x`: Get maven-color-gossip-bundle: [tar.gz](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.1.1/maven-color-gossip-2.1.1-bundle.tar.gz) or [zip](https://dl.bintray.com/jcgay/maven/com/github/jcgay/maven/color/maven-color-gossip/2.1.1/maven-color-gossip-2.1.1-bundle.zip).
+Maven >= `3.5.x`: Get maven-color-gossip-bundle (without Jansi): [tar.gz](https://repo1.maven.org/maven2/fr/jcgay/maven/color/maven-color-gossip/3.0.1/maven-color-gossip-3.0.1-bundle-without-jansi.tar.gz) or [zip](https://repo1.maven.org/maven2/fr/jcgay/maven/color/maven-color-gossip/3.0.1/maven-color-gossip-3.0.1-bundle-without-jansi.zip).  
+Maven < `3.5.x`: Get maven-color-gossip-bundle: [tar.gz](https://repo1.maven.org/maven2/fr/jcgay/maven/color/maven-color-gossip/3.0.1/maven-color-gossip-3.0.1-bundle.tar.gz) or [zip](https://repo1.maven.org/maven2/fr/jcgay/maven/color/maven-color-gossip/3.0.1/maven-color-gossip-3.0.1-bundle.zip).
 
 Extract it in your `$M2_HOME` folder. It contains gossip dependencies.  
 
-    tar xvfz maven-color-gossip-2.1.1-bundle.tar.gz -C $M2_HOME
+    tar xvfz maven-color-gossip-3.0.1-bundle-without-jansi.tar.gz -C $M2_HOME
 
 Delete `$M2_HOME/lib/slf4j-simple-1.7.x.jar` or `maven-slf4j-provider-x.x.x` (depends on your Maven version).
 
